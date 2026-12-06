@@ -14,7 +14,7 @@
 
 ### 👨‍💻 About me
 
-- 🐺 **Senior Full Stack Developer at [Arctic Wolf](https://arcticwolf.com)** — building agentic AI workflows and event-driven systems.
+- 🐺 **Senior Full Stack Developer at [Arctic Wolf](https://arcticwolf.com)** — building agentic AI workflows and event-driven systems, with Claude and Kiro in my daily toolkit.
   - Shipped an in-house Case Management platform end to end, replacing Zendesk across 1,000 agent seats (~$1.5M/year saved).
   - Built agentic AI tooling for build, release and ops that cut manual intervention by 40%.
   - Designed a real-time Digest Notification system in Go with async workers (+35% customer engagement).
@@ -28,7 +28,7 @@
 
 | Project | What it is | Stack |
 |---|---|---|
-| **[DiffDocs](https://diffdocs.vercel.app)** | Ask questions about developer docs and get answers where every claim cites its source page — or see what changed between two library versions, explained from a real diff. | Python · RAG · Claude API |
+| **[DiffDocs](https://diffdocs.vercel.app)** | Ask questions about developer docs and get answers where every claim cites its source page — or see what changed between two library versions, explained from a real diff. | Python · RAG · Claude API · Claude Code |
 | **[CrumbLine](https://crumbline-game.vercel.app)** | One-finger mobile physics game: draw a shape to protect the cake while the bugs chew it into crumbs. 25 levels across 5 worlds + Endless mode. | JavaScript · HTML5 Canvas · Planck.js |
 | **[Gully Guardians](https://gully-guardians.vercel.app)** | Desi superhero parody fighting game for the browser — two universes, 12 fighters, touch controls. | JavaScript · Canvas |
 | **[Incident Copilot](https://github.com/deepankkartikey/AI-Incident-Commander)** | Slack-first incident management with LLM-driven timeline reconstruction and postmortem drafting. | Go · Python · Llama 3.1 |
@@ -39,9 +39,11 @@
 
 ### 🛠 Tech I work with
 
-**AI engineering:** agentic workflows · LLM integration (Claude API, Copilot) · RAG · AI-assisted SDLC automation
+**🤖 AI-driven development:** I build with **Claude** (Claude Code, Claude API) and **Kiro** every day — agentic workflows, spec-driven development, RAG and AI-assisted SDLC automation.
 
 <p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/claude/claude-original.svg" title="Claude (Claude Code · Claude API)" alt="Claude" width="40" height="40"/>&nbsp;
+  <img src="https://kiro.dev/icon.svg" title="Kiro" alt="Kiro" width="40" height="40"/>&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original-wordmark.svg" title="Go" alt="Go" width="40" height="40"/>&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" title="TypeScript" alt="TypeScript" width="40" height="40"/>&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" title="Node.js" alt="Node.js" width="40" height="40"/>&nbsp;
